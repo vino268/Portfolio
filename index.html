@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vinoth || Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Vinoth || Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#main">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Section -->
+  <div id="main" class="main">
+    <div class="left-content">
+      <h1>Hi, I'm <span>Vinoth</span></h1>
+      <h2><span class="highlight">Web</span> Developer</h2>
+      <p>I’m Vinoth, a creative web developer with a strong interest in designing clean and interactive web interfaces.</p>
+      <div class="buttons">
+        <!-- ✅ Updated Download Button -->
+     <button>Hire Me</button>
+
+        
+        <!-- Contact Me Button -->
+        <a href="mailto:vinothelango2110@gmail.com?subject=Let's%20Work%20Together&body=Hi%20Vinoth%2C%20I'm%20interested%20in%20collaborating%20with%20you." class="btn secondary">Contact Me</a>
+      </div>
+      <div class="social-icons">
+        <a href="https://leetcode.com/u/VinothE/"><img src="leetcode-24.png" alt="Leetcode" /></a>
+        <a href="https://www.linkedin.com/in/vinoth-raj-7738242a3/"><img src="linkedin.png" alt="LinkedIn" /></a>
+        <a href="https://github.com/vino268"><img src="github.png" alt="Twitter" /></a>
+      </div>
+    </div>
+    <div class="right-content">
+      <img src="IMG_20241201_095952_417 (1).png" alt="Vinoth Image" class="profile-img" width="200px" height="200px">
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="home-section">
+    <div class="home-content">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <img src="IMG_20241201_095952_417 (1).png" alt="Vinoth" class="home-img">
+      <p class="about-text">
+        I'm Vinoth, a passionate Web developer. I love crafting clean and responsive web interfaces using HTML, CSS, and JavaScript.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="education-section">
+    <h2 class="section-title">Education <span>Skills</span></h2>
+    <div class="education-card">
+      <img src="education-icon.png.png" alt="Education Icon" class="edu-icon">
+      <h3>Bachelor of Computer Science</h3>
+      <p class="edu-duration">2023 - Present | Nandha Engineering College</p>
+      <p class="edu-description">
+        Currently pursuing a Bachelor's degree in Computer Science. Learning core subjects such as Data Structures, Web Development, and Algorithms.
+      </p>
+    </div>
+    <div class="education-card">
+      <img src="education-icon.png.png" alt="Education Icon" class="edu-icon">
+      <h3>Higher Secondary Education</h3>
+      <p class="edu-duration">2021 - 2023 | Vidhya Vikas Matric Hr.Sec.School</p>
+      <p class="edu-description">
+        Completed Higher Secondary Schooling with a focus on Computer Science and Mathematics.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-container">
+      <div class="skill-box">
+        <h3>Coding Skills</h3>
+        <div class="skill">
+          <span>HTML</span>
+          <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+        </div>
+        <div class="skill">
+          <span>CSS</span>
+          <div class="progress-bar"><div class="progress" style="width: 68%;"></div></div>
+        </div>
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+        </div>
+        <div class="skill">
+          <span>Java</span>
+          <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+        </div>
+      </div>
+      <div class="skill-box">
+        <h3>Professional Skills</h3>
+        <div class="skill">
+          <span>Web Design</span>
+          <div class="progress-bar"><div class="progress" style="width: 30%;"></div></div>
+        </div>
+        <div class="skill">
+          <span>Web Development</span>
+          <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+        </div>
+        <div class="skill">
+          <span>Graphic Design</span>
+          <div class="progress-bar"><div class="progress" style="width: 5%;"></div></div>
+        </div>
+        <div class="skill">
+          <span>SEO Marketing</span>
+          <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2 class="section-title">Contact <span>Me!</span></h2>
+    <form class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+      </div>
+      <div class="form-row">
+        <input type="tel" placeholder="Mobile Number">
+        <input type="text" placeholder="Email Subject">
+      </div>
+      <textarea rows="5" placeholder="Your Message" ></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+<script>
+  document.querySelector('.contact-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    alert('Thank you! Your message has been sent.');
+    this.reset(); 
+  });
+</script>
+
+</body>
+</html>
