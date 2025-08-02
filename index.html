@@ -124,28 +124,42 @@
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="contact-section">
-    <h2 class="section-title">Contact <span>Me!</span></h2>
-    <form class="contact-form">
-      <div class="form-row">
-        <input type="text" placeholder="Full Name" required>
-        <input type="email" placeholder="Email Address" required>
-      </div>
-      <div class="form-row">
-        <input type="tel" placeholder="Mobile Number">
-        <input type="text" placeholder="Email Subject">
-      </div>
-      <textarea rows="5" placeholder="Your Message" ></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </section>
+<!-- ✅ Correct -->
+<section id="contact" class="contact-section">
+  <h2 class="section-title">Contact <span>Me!</span></h2>
+
+  <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    
+    <!-- ✅ Web3Forms Access Key -->
+    <input type="hidden" name="access_key" value="8340d2c9-5ef5-4b23-8f1c-e37ffb832e9f">
+
+    <!-- ✅ Optional: Redirect to a thank-you page -->
+    <input type="hidden" name="redirect" value="https://your-portfolio.com/thank-you.html">
+    
+    <!-- ✅ Optional: Add email metadata -->
+    <input type="hidden" name="from_name" value="Vinoth Portfolio Contact">
+
+    <div class="form-row">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+    </div>
+    <div class="form-row">
+      <input type="tel" name="phone" placeholder="Mobile Number">
+      <input type="text" name="subject" placeholder="Email Subject">
+    </div>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    
+    <button type="submit">Send Message</button>
+  </form>
+</section>
 <script>
-  document.querySelector('.contact-form').addEventListener('submit', function(event) {
-    event.preventDefault();
-    alert('Thank you! Your message has been sent.');
-    this.reset(); 
+  const form = document.querySelector("form");
+  form.addEventListener("submit", function () {
+    alert("Your message is being sent...");
   });
 </script>
+
+
 
 </body>
 </html>
